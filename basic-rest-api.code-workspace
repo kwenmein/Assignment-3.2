@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../basic-rest-api"
+		},
+		{
+			"path": "../user service"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {}
+}
